@@ -1,0 +1,52 @@
+.page {
+    display: flex;
+    width: 100%;
+    position: relative;
+    height: 100%;
+    overflow: scroll;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.d-flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.p13 {
+    overflow-x: scroll;
+    position: relative;
+    padding: 6px;
+
+    & .content {
+        width: 100%;
+    }
+
+    & main {
+        & .block {
+            position: relative;
+            background-color: var(--color-aqua);
+            border: 1px solid var(--color-forestgreen);
+            & .block__text_b1{
+                position: relative;
+                & img{
+                    width: 30dvw;
+                }
+            }
+            & nav {
+                margin-right: 6px;
+                padding: 10px 15dvw 10px 20px;
+                background-color: var(--color-bisque);
+                height: fit-content;
+            }
+
+            & .block__text {
+                margin-right: 6px;
+                background-color: var(--color-darkgray);
+            }
+
+        }
+    }
+}

@@ -1,0 +1,53 @@
+@import url(layout.css);
+
+*,
+*::after,
+*::before{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#app{
+    height: 100vh;
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* colors-styles */
+
+:root {
+    --color-light-green: #C8FC98;
+    --color-light-gray: #EAEAEA;
+    --color-light-yellow: #FFFF80;
+    --color-yellow: #FDE95E;
+    --color-red: red;
+    --color-blue: blue;
+    --color-green: green;
+    --color-blueviolet: blueviolet;
+    --color-darkred: darkred;
+    --color-peru: peru;
+    --color-forestgreen: forestgreen;
+    --color-indianred: indianred;
+    --color-indigo: indigo;
+    --color-white: white;
+    --color-aqua: aqua;
+    --color-bisque: bisque;
+    --color-darkgray: darkgray;
+    --color-limegreen: limegreen;
+    --color-aquamarine: aquamarine;
+}
+
+/* text-styles */
+
+.text-bold{
+    font-weight: bold;
+}
+.text-italic{
+    font-style: italic;
+}
+.text-red{
+    color: var(--color-red);
+}

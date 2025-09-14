@@ -1,0 +1,23 @@
+.page{
+    display: flex;
+    width: 100%;
+    position: relative;
+    height: 100%;
+    overflow-y: scroll;
+}
+
+.p1{
+    & header{
+        min-height: 70px;
+        background: var(--color-light-gray);
+    }
+    & main{
+        display: flex;
+
+        & > .c-left{
+            min-width: 200px;
+            width: 200px;
+            background: var(--color-light-green);
+        }
+    }
+}

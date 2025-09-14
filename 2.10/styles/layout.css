@@ -1,0 +1,35 @@
+.page{
+    display: flex;
+    width: 100%;
+    position: relative;
+    height: 100%;
+    overflow: scroll;
+}
+.d-flex{
+    display: flex;
+}
+.d-flex-column{
+    display: flex;
+    flex-direction: column;
+}
+.p10{
+    overflow-x: scroll;
+    position: relative;
+    padding: 6px;
+    & .content{
+        width: 100%;
+    }
+    & main{
+        & .float{
+            margin: 10px;
+            width: 200px;
+            height: 100px;
+
+            background-color: var(--color-aquamarine);
+        }
+        & .clear{
+            width: 100%;
+            background-color: var(--color-bisque);
+        }
+    }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/index.css">
+    <title>TSU Web lab2: 2.2</title>
+    <script src="index.js"></script>
+</head>
+<body>
+    <div id="app" class="app">
+        <div class="page p2">
+            <div class="content">
+                <header><h1>CSS Liquid Layout #3.2 (Fluid-Fluid-Fixed)</h1></header>
+                <main>
+                    <div class="c-left">
+                        <span class="text-bold">Left Column</span>
+                        <span class="text-red text-italic text-bold">25%</span> <br>
+                        <span class="inner-stext"></span>
+                    </div>
+                    <div class="c-liq">
+                        <span class="text-bold">Content Columns</span>
+                        <span class="text-red text-italic text-bold">Fluid</span>
+                        <span class="inner-stext"></span>
+                    </div>
+                    <div class="c-right">
+                        <span class="text-bold">Right Column</span>
+                        <span class="text-red text-italic text-bold">200px</span>
+                        <span class="inner-stext"></span>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </div>
+    <style>
+    .page{
+        display: flex;
+        width: 100%;
+        position: relative;
+        height: 100%;
+    }
+    </style>
+</body>
+</html>

@@ -1,0 +1,35 @@
+.page{
+    display: flex;
+    width: 100%;
+    position: relative;
+    height: 100%;
+    overflow: scroll;
+}
+.d-flex{
+    display: flex;
+}
+.d-flex-column{
+    display: flex;
+    flex-direction: column;
+}
+.p9{
+    overflow-x: scroll;
+    padding: 6px;
+    & main{
+        & > .main-text{
+            position: relative;
+
+            min-width: max(480px, 30%);
+            width: max(480px, 30%);
+            margin: auto;
+
+            background: var(--color-blue);
+            color: var(--color-light-gray);
+
+            & img{
+                float: right;
+                display: block;
+            }
+        }
+    }
+}

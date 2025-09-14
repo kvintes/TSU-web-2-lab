@@ -1,0 +1,39 @@
+.page{
+    display: flex;
+    width: 100%;
+    position: relative;
+    height: 100%;
+    overflow: scroll;
+}
+.d-flex{
+    display: flex;
+}
+.d-flex-column{
+    display: flex;
+    flex-direction: column;
+}
+.p11{
+    overflow-x: scroll;
+    position: relative;
+    padding: 6px;
+    & .content{
+        width: 100%;
+    }
+    & main{
+        & .text-block{
+            position: relative;
+            height: 210px;
+            width: 100%;
+            border: 1px solid var(--color-forestgreen);
+
+            & .text{
+                flex: 1;
+                background-color: var(--color-aqua);
+            }
+
+            & img{
+                height: 100%;
+            }
+        }
+    }
+}

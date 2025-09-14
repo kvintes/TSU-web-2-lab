@@ -1,0 +1,46 @@
+.page{
+    display: flex;
+    width: 100%;
+    position: relative;
+    height: 100%;
+    overflow: scroll;
+}
+.d-flex{
+    display: flex;
+}
+.d-flex-column{
+    display: flex;
+    flex-direction: column;
+}
+.p9{
+    overflow-y: auto;
+    & .content{
+        padding: 6px;
+        display: flex;
+        height: fit-content;
+
+        & nav{
+            padding: 20px 80px 20px 40px;
+            background-color: var(--color-bisque);
+        }
+
+        & .emp{
+            flex: 1;
+            background-color: var(--color-aqua);
+        }
+    }
+    & main{
+        flex: 1;
+        & > .main-text{
+            background: var(--color-darkgray);
+        }
+    }
+    & footer{
+        height: 70px;
+        position: fixed;
+        width: 100%;
+        bottom: 0;
+
+        background-color: var(--color-limegreen);
+    }
+}
